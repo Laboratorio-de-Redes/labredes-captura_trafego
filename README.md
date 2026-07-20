@@ -1,5 +1,8 @@
 # VM4 — Captura de Tráfego e Geração de Fluxos
 
+*_Autor: Gustavo Assis_* [![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=flat&logo=github&logoColor=white)](https://github.com/GustavoAssis4)
+
+---
 **Módulo de captura passiva de tráfego e geração de fluxos de rede da Plataforma Distribuída de Gerenciamento, Monitoramento, Observabilidade e Segurança de Redes, Laboratório de Redes, IFES Campus Guarapari.**
 
 Implementado com **Python + Scapy + Docker**, com escuta em subinterfaces VLAN via port mirroring (SPAN) e envio periódico dos fluxos para a API REST da VM1.
